@@ -1,0 +1,35 @@
+[
+    {
+        "name": "sameer",
+        "id": "b09cec79",
+        "age": 20,
+        "course": "failed",
+        "address": {
+            "country": "india",
+            "city": "punjab",
+            "pincode": 140507
+        }
+    },
+    {
+        "name": "sameer",
+        "id": "19bafffa",
+        "age": 20,
+        "course": "failed",
+        "address": {
+            "country": "india",
+            "city": "punjab",
+            "pincode": 140507
+        }
+    },
+    {
+        "name": "sameer",
+        "id": "fa9d281d",
+        "age": 20,
+        "course": "failed",
+        "address": {
+            "country": "india",
+            "city": "punjab",
+            "pincode": 140507
+        }
+    }
+]

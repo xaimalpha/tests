@@ -1,0 +1,43 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Sameer",
+      "age": 20,
+      "course": "Python"
+    },
+    {
+      "id": "2",
+      "name": "Priya",
+      "age": 22,
+      "course": "Web Development"
+    },
+    {
+      "id": "3",
+      "name": "Amit",
+      "age": 21,
+      "course": "Data Science"
+    }
+  ],
+  "posts": [
+    {
+      "id": "101",
+      "userId": "1",
+      "title": "Meri Pehli API",
+      "body": "Localhost par JSON server chalana bahut aasaan hai."
+    },
+    {
+      "id": "102",
+      "userId": "2",
+      "title": "Python Requests",
+      "body": "GET aur POST requests se data fetch aur send karte hain."
+    },
+    {
+      "userId": "1",
+      "title": "learn",
+      "body": "Localhost par JSON server chalana bahut aasaan nhi hai.",
+      "id": "cjZP21lC944"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
